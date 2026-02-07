@@ -1,0 +1,19 @@
+# Datasets
+chest_xray/
+
+# Virtual environments
+venv/
+gradcam_env/
+gradcam/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE
+.vscode/
+*.code-workspace
+
+# Test files
+test_image.jpg.png
